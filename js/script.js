@@ -91,7 +91,7 @@ $(document).ready(function () {
 });
 
 
-//categories highlight
+//works table highlighter
 $(document).ready(function () {
   // on button click
   $("#categories button").click(function () {
@@ -113,30 +113,26 @@ $(document).ready(function () {
         }
       });
     });
-    //iterate all buttons
-    $("categories button").each(function () {
-      //reset colors
-      $(this).removeClass("tertiary");
-      //if this is the clicked button, make active - otherwise hover function
-      if ($(this).hasClass(target)) {
-        $(this).addClass("tertiary");
-      } else {
-        $(this).hover(function () {
-          $(this).addClass("tertiary");
-        }, function () {
-          $(this).removeClass("tertiary");
-        });
-      }
-    });
+
+    //reset button colors
+    $("#categories button").removeClass("tertiary");
+    //focus clicked button
+    $(this).addClass("tertiary");
+
+    
+
+		//disable hover function
+    //$(this).css("pointer-events", "none");
+    //re-enable after 500ms
+    //$(this).delay(500).css("pointer-events", "auto");
   });
 });
 
 
 // hover effect
-$(document).ready(function () {
+$(document).ready(function hover_opacity() {
 
   var $works = $('#works td');
-  var $caption = $('#works td a');
   var original_opacity;
 
   $works.hover(
@@ -147,23 +143,8 @@ $(document).ready(function () {
     },
     function () {
       $(this).stop().fadeTo(200, original_opacity);
-      //$(this).animate({
-      //  "transform": scaleX(1)
-      //}, 300);
     }
   );
-
-  $caption.filter(':nth-child(1)')
-    .on('mouseover', function () {
-      $(this).find('strong').stop(true).animate({
-        opacity: 1
-      }, duration);
-    })
-    .on('mouseout', function () {
-      $(this).find('strong').stop(true).animate({
-        opacity: 0
-      }, duration);
-    });
 });
 
 
