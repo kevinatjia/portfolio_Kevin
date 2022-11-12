@@ -280,7 +280,7 @@ body {
     animation: float 4s ease-in-out infinite;
 }
 
-.categories-pointer h4 {
+.categories-pointer span {
     margin: inherit;
     text-align: center;
     font-weight: 400;
@@ -449,18 +449,6 @@ body {
 
 /* ========== SECTION 2 - CONTENTS GENERAL ========== */
 
-/* @media screen and (max-width: 600px) {
-    #contents p, h6{
-        padding: 40px 20px;
-    }
-}
-
-@media screen and (min-width: 600px) {
-    #contents p, h6 {
-        padding: 40px 22.5%;
-    }
-} */
-
 #contents {
     height: auto;
     color: var(--tertiary-color);
@@ -571,7 +559,7 @@ div {
 }
 
 #contents .collapsible:after {
-    content: '\002B';
+    content: '\002B';               /* Unicode character for "minus" sign (+) */
     color: var(--tertiary-color);
     font-weight: bold;
     float: left;

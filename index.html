@@ -27,11 +27,6 @@
   <script src="js/script.js"></script>
   <link rel="stylesheet" href="css/main.css">
 
-  <!--<script>
-    function resizeIframe(obj) {
-      obj.style.height = obj.contentWindow.document.documentElement.scrollHeight + 'px';
-    }
-  </script>-->
 </head>
 
 <body>
@@ -52,7 +47,7 @@
 
       <a href="#categories">
         <div class="categories-pointer">
-          <h4>Works</h4>
+          <span>Works</span>
           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-down"
             viewBox="0 0 16 16" style="position:absolute;left:50%;transform:translate(-50%,0);">
             <path fill-rule="evenodd"
@@ -189,30 +184,31 @@
       </table>
 
       <div id="work1">
-        <div class="container py-5">
+        <div class="container-fluid px-4 py-5">
 
           <div class="row py-4 align-items-center justify-content-center">
-            <div class="col-8 col-md-6 col-lg-5">
+            <div class="col-8 col-lg-5">
               <h6 class="title">ABOUT ME</h6>
               <span class="work-date">1996/09/03</span>
             </div>
-            <div class="col-4 col-md-4 col-lg-3">
+            <div class="col-4 col-lg-3">
               <div class="tools"><span id="interests">INTERESTS</span><span>Bouldering</span><span>Racket
                   Sports</span><span>Video Games</span><span>Piano</span></div>
             </div>
           </div>
 
           <div class="row py-3 justify-content-center">
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <div class="line"></div>
             </div>
           </div>
 
           <div class="row py-5 justify-content-center">
-            <div class="col-12 col-md-4">
-              <p>
+            <div class="col-12 col-lg-4">
+              <h3 class="pb-3">
                 Hi! My name is Kevin.
-                <br><br><br>
+              </h3>
+              <p>
                 I come from Epe, a rural town in The Netherlands.
                 Currently, I am studying at Toyo University in Tokyo, Japan, majoring in Information Networking for
                 Innovation
@@ -241,35 +237,28 @@
             </div>
           </div>
         </div>
-
-        <div class="row justify-content-center">
-          <div class="col-12 col-md-8">
-
-          </div>
-        </div>
-
       </div>
 
       <div id="work2">
-        <div class="container py-5">
+        <div class="container-fluid px-4 py-5">
 
           <div class="row py-4 justify-content-center">
-            <div class="col-8 col-md-6 col-lg-5">
+            <div class="col-8 col-lg-5">
               <h6 class="title">OMNITORCH</h6>
               <span class="work-date">2020/Fall</span>
             </div>
-            <div class="col-4 col-md-4 col-lg-3">
+            <div class="col-4 col-lg-3">
               <div class="tools"><span>Autodesk Fusion 360</span><span>Illustrator</span><span>Photoshop</span>
               </div>
             </div>
           </div>
 
           <div class="row py-3 justify-content-center">
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <div class="line"></div>
             </div>
 
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <button type="button" class="collapsible" id="description3" href="#description3">
                 View project description
               </button>
@@ -300,7 +289,7 @@
               </div>
             </div>
 
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <div class="line"></div>
             </div>
 
@@ -317,21 +306,24 @@
             </div>
           </div>
 
-          <div class="row g-4 justify-content-center">
-            <div class="col-6 py-5">
-              <h3>
+          <div class="row gx-4 pb-5 justify-content-center">
+            <div class="col-6">
+              <h3 class="m-0">
                 A flashlight designed to be more than just a flashlight
               </h3>
+              <h4 class="mb-3" style="color:var(--secondary-color)">
+                Concept
+              </h4>
               <p>
                 Flashlights are typically seen as a practical tool - they shed light into the darkness.
-                Now that everyone has smartphones with a flashlight function on them at all times,
-                the need for actual flashlights is becoming less and less; as a practical tool that is.
-                The Omnitorch is more than a practical tool.
-                It is a modern torch, an ambient light source, a fun plaything, and it just looks cool.
+                Now that everyone has a smartphone with flashlight function on them at all times,
+                the demand for actual flashlights is becoming less and less; for its practical uses that is.
+                The OmniTorch is more than a regular flashlight.
+                It is a modern torch, an ambient light source, a fun plaything, and it looks cool.
               </p>
             </div>
 
-            <div class="col-6 py-5">
+            <div class="col-6">
               <img src="img/omnitorch/MultiUse.jpg" width="100%" class="mx-auto d-block"
                 alt="Omnitorch Properties" />
             </div>
@@ -344,22 +336,26 @@
             </div>
           </div>
 
-          <div class="row g-4 justify-content-center">
-            <div class="col-6 py-5">
+          <div class="row gx-4 py-5 justify-content-center">
+            <div class="col-6">
               <h3>
                 Inspiration
               </h3>
               <p>
                 This school project was inspired by the Netflix series <span class="italic">Dark</span>.
                 The series features a futuristic flashlight, resembling a ball of light.
-                Liking the design of this futuristic take on a flashlight, I was inspired to create my own version.
+                In the show it is used by the main character for his exploration, giving the resemblance of a modern torch.
+                After the series launched, this flashlight garnered quite the onlline attention for its unique design.
+                Others have created working prototypes inspired by the design,
+                but none that I had seen seemed polished enough to be turned into a sellable product.
+                <br><br>
+                Which is why I decided to try designing one myself.
               </p>
             </div>
 
-            <div class="col-6 py-5">
+            <div class="col-6">
               <div class="text-over-img mx-auto" width="100%">
-                <img src="img/omnitorch/dark1.jpg" width="100%" class="mx-auto d-block"
-                  alt="Netflix Dark's flashlight">
+                <img src="img/omnitorch/Dark1.jpg" width="100%" alt="Netflix Dark's flashlight">
                 <p class="overlay-text-topright">
                   <span style="color:#E50914;">NETFLIX</span> | Dark
                 </p>
@@ -367,9 +363,18 @@
             </div>
           </div>
 
-          <div class="row justify-content-center">
+          <div class="row pt-4 g-0 justify-content-center">
+            <div class="col-6">
+              <img src="img/omnitorch/Properties.jpg" width="100%" alt="Omnilight's features labeled">
+            </div>
+            <div class="col-6">
+              <img src="img/omnitorch/CrossSection.jpg" width="100%" alt="Cross section for view from the inside">
+            </div>
+          </div>
+
+          <div class="row py-1 g-0">
             <div class="col-12">
-              
+              <p style="color:var(--secondary-color);">Left: Labeled side front view &emsp; // &emsp; Right: Cross section and LED lightbulb plates for reference</p>
             </div>
           </div>
 
@@ -377,10 +382,10 @@
       </div>
 
       <div id="work3">
-        <div class="container py-5">
+        <div class="container-fluid px-4 py-5">
 
           <div class="row py-4 justify-content-center">
-            <div class="col-8 col-md-6 col-lg-5">
+            <div class="col-8 col-lg-5">
               <h6 class="title">TOYO<br>INTERNATIONAL<br>FILM FESTIVAL</h6>
               <br>
               <a href="https://www.tiff-toyo.com/" target="_blank">
@@ -388,80 +393,84 @@
               </a>
               <span class="work-date">Team Project</span>
             </div>
-            <div class="col-4 col-md-4 col-lg-3">
+            <div class="col-4 col-lg-3">
               <div class="tools"><span>OBS</span><span>Adobe Premiere
                   Pro</span><span>Wix</span><span>JavaScript</span><span>Powerpoint</span></div>
             </div>
           </div>
 
           <div class="row py-3 justify-content-center">
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <div class="line"></div>
             </div>
 
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <button type="button" class="collapsible" id="description2" href="#description2">
                 View project description
               </button>
 
               <div class="collapsible-content">
-                <p>
-                  The Toyo International Film Festival, TIFF for short, is the initiative of TGS, a group of Toyo
-                  University
-                  students supervised by university staff <a href="https://www.youtube.com/c/ToyoGemstone/about"
-                    target="_blank">(more info on TGS here)</a>.
-                  The festival consists of two parts, the Short Film Competition and the Collaborative Movie Project:
-                </p>
-                <div class="container text-center">
-
-                  <div class="row">
-                    <div class="col-6">
-                      <h2>Short Film<br>Competition</h2>
-                    </div>
-                    <div class="col-6">
-                      <h2>Colaborative<br>Movie Project</h2>
-                    </div>
-                  </div>
-
-                  <div class="row">
-                    <div class="col-6">
-                      <p>Members of Toyo University and its partner universities worldwide are invited to participate
-                        and
-                        share
-                        their voices by submitting their original short films. TIFF receives open submissions on the
-                        short
-                        film
-                        competition program.</p>
-                    </div>
-                    <div class="col-6">
-                      <p>Collaborative Movie is a single compilation of episodic films, each filmed in different
-                        countries.
-                        A
-                        selected number of partner institutions will collaborate with students from Toyo University.</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="row">
-                  <div class="col-12">
-                    <p>
-                      TIFF aims to create a brand-new cross-cultural platform,
-                      where everyone's unique voices are heard loud and clear without any limits or restrictions.
-                      The founding year, 2021, its title was 'Your Voice'.
-                    </p>
-                  </div>
-                </div>
+                
               </div>
             </div>
 
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <div class="line"></div>
             </div>
 
           </div>
 
+          <div class="row py-5">
+            <p>
+              The Toyo International Film Festival, TIFF for short, is the initiative of TGS, a group of Toyo
+              University
+              students supervised by university staff <a href="https://www.youtube.com/c/ToyoGemstone/about"
+                target="_blank">(more info on TGS here)</a>.
+              The festival consists of two parts, the Short Film Competition and the Collaborative Movie Project:
+            </p>
+            <div class="container-fluid text-center">
+
+              <div class="row">
+                <div class="col-6">
+                  <h2>Short Film<br>Competition</h2>
+                </div>
+                <div class="col-6">
+                  <h2>Colaborative<br>Movie Project</h2>
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="col-6">
+                  <p>Members of Toyo University and its partner universities worldwide are invited to participate
+                    and
+                    share
+                    their voices by submitting their original short films. TIFF receives open submissions on the
+                    short
+                    film
+                    competition program.</p>
+                </div>
+                <div class="col-6">
+                  <p>Collaborative Movie is a single compilation of episodic films, each filmed in different
+                    countries.
+                    A
+                    selected number of partner institutions will collaborate with students from Toyo University.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-12">
+                <p>
+                  TIFF aims to create a brand-new cross-cultural platform,
+                  where everyone's unique voices are heard loud and clear without any limits or restrictions.
+                  The founding year, 2021, its title was 'Your Voice'.
+                </p>
+              </div>
+            </div>
+          </div>
+
           <div class="row py-5 justify-content-center">
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <p>
                 Nominated works of Short Film Competition and completed work of Collaborative Movie were screened at
                 Toyo University's Inoue Enryo Hall at the premier on December 11, 2021.
@@ -471,7 +480,7 @@
           </div>
 
           <div class="row justify-content-center">
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <h3 class="side-frame">TIFF 2021</h3>
               <div class="iframe-slideshare-16x9">
                 <iframe width="100%" src="https://www.youtube.com/embed/Guqq1iUhvOk?start=1915" title="TIFF 2021"
@@ -488,14 +497,14 @@
       </div>
 
       <div id="work4">
-        <div class="container py-5">
+        <div class="container-fluid px-4 py-5">
 
           <div class="row py-4 justify-content-center">
-            <div class="col-8 col-md-6 col-lg-5">
+            <div class="col-8 col-lg-5">
               <h6 class="title">GRAPEVINE</h6>
               <span class="work-date">Group Project | 2020-2021</span>
             </div>
-            <div class="col-4 col-md-4 col-lg-3">
+            <div class="col-4 col-lg-3">
               <div class="tools">
                 <span>Django</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Figma</span>
               </div>
@@ -503,11 +512,11 @@
           </div>
 
           <div class="row py-3 justify-content-center">
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <div class="line"></div>
             </div>
 
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <button type="button" class="collapsible" id="description4" href="#description4">
                 View project description
               </button>
@@ -542,14 +551,14 @@
               </div>
             </div>
 
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <div class="line"></div>
             </div>
 
           </div>
 
           <div class="row py-5 justify-content-center">
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <h3 class="side-frame">DEMO</h3>
               <video width="100%" controls>
                 <source src="img/grapevine/demo.mp4" type="video/mp4">
@@ -559,7 +568,7 @@
           </div>
 
           <div class="row pb-5 justify-content-center">
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <p>
                 <span class="bold">TARGET USER - </span>
                 Grapevine is designed specifically for those that struggle to keep up with the abundance of social media
@@ -574,7 +583,7 @@
           </div>
 
           <div class="row justify-content-center">
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <h2 class="side-frame">SURVEY</h2>
               <div class="iframe-slideshare-16x9">
                 <iframe
@@ -591,25 +600,25 @@
       </div>
 
       <div id="work5">
-        <div class="container py-5">
+        <div class="container-fluid px-4 py-5">
 
           <div class="row py-4 justify-content-center">
-            <div class="col-8 col-md-6 col-lg-5">
+            <div class="col-8 col-lg-5">
               <h6 class="title">KONOMI KOME</h6>
               <span class="work-date">2021/Spring</span>
             </div>
-            <div class="col-4 col-md-4 col-lg-3">
+            <div class="col-4 col-lg-3">
               <div class="tools">
                 <span>Autodesk Fusion 360</span><span>Photoshop</span><span>Illustrator</span></div>
             </div>
           </div>
 
           <div class="row py-3 justify-content-center">
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <div class="line"></div>
             </div>
 
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <button type="button" class="collapsible" id="description6" href="#description6">
                 View project description
               </button>
@@ -635,26 +644,26 @@
               </div>
             </div>
 
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <div class="line"></div>
             </div>
 
           </div>
 
           <div class="row py-5 justify-content-center">
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
               <p>To be added</p>
             </div>
           </div>
 
           <div class="row pb-5 justify-content-center">
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
 
             </div>
           </div>
 
           <div class="row justify-content-center">
-            <div class="col-12 col-md-8">
+            <div class="col-12 col-lg-8">
 
             </div>
           </div>
@@ -688,7 +697,7 @@
           height="450px" style="opacity:.15;" />
       </div>
 
-      <div class="container h-100" style="padding:100px 0;">
+      <div class="container-fluid h-100" style="padding:100px 0;">
         <div class="row h-100 justify-content-center align-items-center overflow-hidden">
 
           <div class="col-auto text-end">
