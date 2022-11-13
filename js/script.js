@@ -46,7 +46,7 @@ $(document).ready(function () {
       .on('progress', function (e) {
         var prog = e.progress;
         $cover.css({
-          transform: 'translate(' + -(prog * 100) + 'px,' + prog * (winH / 2) + 'px)',
+          //transform: 'translate(' + -(prog * 100) + 'px,' + prog * (winH / 2) + 'px)',
           opacity: 1 - prog
         });
       })
