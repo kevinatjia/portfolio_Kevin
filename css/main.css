@@ -280,7 +280,7 @@ body {
     animation: float 4s ease-in-out infinite;
 }
 
-.categories-pointer span {
+.categories-pointer h4 {
     margin: inherit;
     text-align: center;
     font-weight: 400;
