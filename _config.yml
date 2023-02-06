@@ -23,7 +23,7 @@ email: kevin.a.tjia@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Kevin Tjia's website portfolio, showcasing his past works related to
   Web Design, Product Design, UX Design, and more.
-baseurl: "kevintjia.dev" # the subpath of your site, e.g. /blog
+baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://kevintjia.dev/" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: "" # xiekaibin
 github_username:  kevinatjia
