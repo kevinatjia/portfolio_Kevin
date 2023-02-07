@@ -1,8 +1,5 @@
-test.html
-test.css
-
-assets/**
-*.zip
-lib/OverlayScrollbars/jquery.overlayScrollbars.js
-lib/OverlayScrollbars/OverlayScrollbars.css
-lib/OverlayScrollbars/OverlayScrollbars.js
+_site
+.sass-cache
+.jekyll-cache
+.jekyll-metadata
+vendor
