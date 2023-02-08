@@ -119,12 +119,12 @@ $(document).ready(function () {
     //focus clicked button
     $(this).addClass("tertiary");
 
-    
+    //disable hover function for 600ms
+    $("#works").css("pointer-events", "none");
+    setTimeout(function () {
+      $("#works").css("pointer-events", "auto");
+    }, 600);
 
-		//disable hover function
-    //$(this).css("pointer-events", "none");
-    //re-enable after 500ms
-    //$(this).delay(500).css("pointer-events", "auto");
   });
 });
 
