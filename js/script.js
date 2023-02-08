@@ -179,6 +179,16 @@ $(function () {
 });
 
 
+// load content files
+$(function () {
+  var includes = $('[data-include]')
+  $.each(includes, function () {
+    var file = 'works/' + $(this).data('include') + '.html'
+    $(this).load(file)
+  })
+})
+
+
 //smooth scroll to section
 $(document).ready(function () {
 
