@@ -559,7 +559,8 @@ div {
 }
 
 #contents .collapsible:after {
-    content: '\002B';               /* Unicode character for "minus" sign (+) */
+    content: '\002B';
+    /* Unicode character for "minus" sign (+) */
     color: var(--tertiary-color);
     font-weight: bold;
     float: left;
@@ -618,6 +619,15 @@ button:focus {
 
 /* ========== SECTION 2 - CONTENTS IMAGE ETC ========== */
 
+.section02 {
+    position: relative;
+    height: auto;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    overflow: hidden;
+}
+
 #contents .switch-image {
     position: relative;
 }
@@ -631,10 +641,6 @@ button:focus {
     object-fit: contain;
     opacity: 0;
     transition: opacity .8s;
-}
-
-#contents .switch-image:hover img.image-hover {
-    opacity: 1;
 }
 
 #contents .text-over-img {
@@ -672,58 +678,71 @@ button:focus {
 }
 
 /* Work 5 */
-.hover-images {
+
+.section05 {
+    position: relative;
+    height: auto;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    overflow: hidden;
+}
+
+.section.section05 .expand-images {
     position: relative;
     top: 0;
     left: 0;
-  }
+}
 
-  .hover-images:hover > .hover-left {
-    transform: translate(calc(-50% - 200px), -50%);
-    transition: ease .5s;
-  }
+.section.section05 .image-mid.expand-left.is-active {
+    -webkit-transform: translate(calc(-50% - 200px), -50%);
+        -ms-transform: translate(calc(-50% - 200px), -50%);
+            transform: translate(calc(-50% - 200px), -50%);
+    -webkit-transition: ease .5s;
+            transition: ease .5s;
+}
 
-  .hover-images:hover > .hover-right {
+.section.section05 .image-mid.expand-right.is-active {
     transform: translate(calc(-50% + 200px), -50%);
     transition: ease .5s;
-  }
+}
 
-  .hover-images:hover > .hover-doubleleft {
+.section.section05 .image-back.expand-doubleleft.is-active {
     transform: translate(calc(-50% - 350px), -50%);
-    transition: ease 1;
-  }
+    transition: ease 1s;
+}
 
-  .hover-images:hover > .hover-doubleright {
+.section.section05 .image-back.expand-doubleright.is-active {
     transform: translate(calc(-50% + 350px), -50%);
-    transition: ease 1;
-  }
+    transition: ease 1s;
+}
 
-
-  .image-top {
+.image-top {
     position: relative;
     top: 0;
     left: 0;
     z-index: 3;
-  }
+}
 
-  .image-mid {
+.image-center {
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+}
+
+.image-mid {
     z-index: 2;
     transition: ease .5s;
     transition-delay: .3s;
-  }
+}
 
-  .image-back {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+.image-back {
     z-index: 1;
     transition: ease 1s;
-  }
+}
+
+/* Side frame */
 
 @media screen and (max-width: 768px) {
     .side-frame {

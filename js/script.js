@@ -8,8 +8,17 @@ $(document).ready(function () {
   var winH = $window.height();
 
   var $cover = $('#js-cover');
+  var $glowImage = $('#js-glow-image');
+  //var $expandImageLeft = $('#js-expand-image-left');
+  //var $expandImageRight = $('#js-expand-image-right');
+  //var $expandImageDoubleLeft = $('#js-expand-image-double-left');
+  //var $expandImageDoubleRight = $('#js-expand-image-double-right');
   var $section01 = $('#js-section01');
+  var $section02 = $('#js-section02');
+  var $section05 = $('#js-section05');
   var scene01 = null;
+  var scene02 = null;
+  var scene05 = null;
 
   var sceneResetFlg = false;
 
@@ -52,6 +61,45 @@ $(document).ready(function () {
       })
       //.setClassToggle($pageList.eq(0), "current") 
       //.addIndicators({name:'section01'}) // add indicators (requires plugin)
+      .addTo(controller);
+
+    /** section02 **/
+    scene02 = new ScrollMagic.Scene({
+        triggerElement: "#js-section02",
+        triggerHook: 'onCenter',
+        duration: (winH / 2)
+      })
+      //.setClassToggle($pageList.eq(1), "current")
+      .offset(winH / 3)
+      .on('enter', function (e) {
+        $glowImage.css({
+          'opacity': .8
+        });
+      })
+      .on('leave', function (e) {
+        $glowImage.css({
+          'opacity': 0
+        });
+      })
+      //.addIndicators({name:'section02'}) // add indicators (requires plugin)
+      .addTo(controller);
+
+    /** section05 **/
+    scene05 = new ScrollMagic.Scene({
+        triggerElement: "#js-section05",
+				triggerHook: 'onCenter',
+				duration: (winH / 2)
+      })
+      //.setClassToggle($pageList.eq(2), "current")
+      .offset(winH / 3)
+      .on('enter', function (e) {
+        $('#js-section05 .expand-left,#js-section05 .expand-right,#js-section05 .expand-doubleleft,#js-section05 .expand-doubleright').addClass('is-active');
+      
+      })
+      .on('leave', function (e) {
+        $('#js-section05 .expand-left,#js-section05 .expand-right,#js-section05 .expand-doubleleft,#js-section05 .expand-doubleright').removeClass('is-active');
+      })
+      //.addIndicators({name:'section05'}) // add indicators (requires plugin)
       .addTo(controller);
 
     sceneResetFlg = true;
