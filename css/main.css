@@ -355,7 +355,7 @@ body {
     color: var(--tertiary-color);
 }
 
-/* ========== SECTION 2 - WORKS ========== */
+/* ========== SECTION 2 - WORKS TABLE ========== */
 
 #works {
     height: auto;
@@ -426,6 +426,18 @@ body {
 
 #works td:hover .overlay {
     opacity: 1;
+}
+
+#works td .overlay #comingsoon {
+    opacity: 1;
+
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
 }
 
 #works .caption {
