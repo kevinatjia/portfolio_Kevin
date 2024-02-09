@@ -139,14 +139,14 @@ $(document).ready(function () {
 });
 
 
-//works table highlighter
+//catalogue highlighter
 $(document).ready(function () {
   // on button click
   $("#categories button").click(function () {
     // retrieve the button value
     var target = $(this).attr("value");
     // iterate all li elements
-    $("#works td").each(function () {
+    $("#catalogue .work-container").each(function () {
 
       $(this).animate({
         "opacity": 0.1
@@ -168,22 +168,23 @@ $(document).ready(function () {
     $(this).addClass("tertiary");
 
     //disable hover function for 600ms
-    $("#works").css("pointer-events", "none");
+    $("#catalogue").css("pointer-events", "none");
     setTimeout(function () {
-      $("#works").css("pointer-events", "auto");
+      $("#catalogue").css("pointer-events", "auto");
     }, 600);
 
   });
 });
 
 
+
 // hover effect
 $(document).ready(function hover_opacity() {
 
-  var $works = $('#works td');
+  var $catalogue = $('#catalogue .work-container');
   var original_opacity;
 
-  $works.hover(
+  $catalogue.hover(
     function () {
       original_opacity = $(this).css("opacity");
       // fadeTo(), the 1st argument is fading duration, 2nd is opacity value
@@ -203,7 +204,7 @@ $(function () {
   $('#contents > #highlight div[id != "highlight1"]').hide();
 
   // click on tab
-  $("#works a").click(function () {
+  $("#catalogue a").click(function () {
     // 一度全てのコンテンツを非表示にする
     $("#contents > div").hide();
     $("#contents > #highlight div").hide();

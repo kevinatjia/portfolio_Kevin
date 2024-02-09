@@ -335,11 +335,12 @@ body {
 }
 
 #categories svg {
-    padding: 10px 1.5vw;
+    padding: 10px 0;
 }
 
 #categories button {
     font-family: inherit;
+    font-size: clamp(12px, 2.5vw, 16px);
     padding: 10px 1.5vw;
     background: transparent;
     border: none;
@@ -355,62 +356,43 @@ body {
     color: var(--tertiary-color);
 }
 
-/* ========== SECTION 2 - WORKS TABLE ========== */
+/* ========== SECTION 2 - CATALOGUE ========== */
 
-#works {
-    height: auto;
-    padding: 0;
-    text-align: center;
-    font-size: 0px;
-    letter-spacing: 0px;
-    word-spacing: 0px;
+#catalogue {
     background-color: var(--dark-grey);
-    white-space: nowrap;
     position: relative;
 }
 
-#works table {
+#catalogue a {
+    height: 60vh;
     width: 100%;
-    table-layout: fixed;
-    text-align: center;
-    overflow-x: auto;
-    overflow: hidden;
-}
-
-#works table,
-#works tr,
-#works td,
-#works a {
-    border: none;
-    border-collapse: collapse;
     margin: 0;
     padding: 0;
-    height: 60vh;
 }
 
-#works td {
-    width: 2%;
-    min-width: 120px;
-    overflow: hidden;
+@media screen and (max-width: 576px) {
+    #catalogue a {
+        height: 30vh;
+    }
 }
 
-#works img {
+#catalogue img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     filter: grayscale(80%);
 }
 
-#works img:hover {
+#catalogue img:hover {
     filter: none !important;
 }
 
-#works a {
+#catalogue a {
     position: relative;
     display: inline-block;
 }
 
-#works .overlay {
+#catalogue .overlay {
     position: absolute;
     top: 0;
     bottom: 0;
@@ -424,11 +406,11 @@ body {
     pointer-events: none;
 }
 
-#works td:hover .overlay {
+#catalogue div:hover .overlay {
     opacity: 1;
 }
 
-#works td .overlay #comingsoon {
+#catalogue div .overlay #comingsoon {
     opacity: 1;
 
     position: absolute;
@@ -440,7 +422,7 @@ body {
     height: 100%;
 }
 
-#works .caption {
+#catalogue .caption {
     color: #FFFFFF;
     font-size: 8vh;
     font-weight: 700;
@@ -453,7 +435,13 @@ body {
     line-height: 5.8vh;
 }
 
-#works .caption p {
+@media screen and (max-width: 576px) {
+    #catalogue .caption {
+        writing-mode: horizontal-tb;
+    }
+}
+
+#catalogue .caption p {
     font-weight: 700;
     line-height: .9em;
     color: #FFFFFF;
