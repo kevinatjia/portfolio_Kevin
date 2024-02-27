@@ -783,7 +783,7 @@ button:focus {
     }
 }
 
-#contents .flex-container {
+#contents .outer-flex-container, #contents .flex-container, #contents .inner-flex-container {
     padding: 0;
     margin: 0;
     list-style: none;
@@ -794,13 +794,14 @@ button:focus {
     display: -webkit-flex;
     display: flex;
   
-    -webkit-flex-flow: row wrap;
-    justify-content: end;
+    -webkit-flex-flow: row wrap-reverse;
+    flex-flow: row wrap-reverse;
+    justify-content: center;
     align-items: stretch;
 }
 
 #contents .flex-item {
-    width: 150px;
+    width: 144px;
     padding: 6px;
     position: relative; /* Required for absolute positioning within the cell */
     display: flex; /* Added to make children flex items */
@@ -819,6 +820,8 @@ button:focus {
 #contents .sticky-col {
     width: 20px !important;
     text-align: right;
+    position: absolute;
+    transform: translateX(-148px);
 }
 
 #contents .fraction-container {
