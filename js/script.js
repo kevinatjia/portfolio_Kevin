@@ -87,14 +87,14 @@ $(document).ready(function () {
     /** section05 **/
     scene05 = new ScrollMagic.Scene({
         triggerElement: "#js-section05",
-				triggerHook: 'onCenter',
-				duration: (winH / 2)
+        triggerHook: 'onCenter',
+        duration: (winH / 2)
       })
       //.setClassToggle($pageList.eq(2), "current")
       .offset(winH / 3)
       .on('enter', function (e) {
         $('#js-section05 .expand-left,#js-section05 .expand-right,#js-section05 .expand-doubleleft,#js-section05 .expand-doubleright').addClass('is-active');
-      
+
       })
       .on('leave', function (e) {
         $('#js-section05 .expand-left,#js-section05 .expand-right,#js-section05 .expand-doubleleft,#js-section05 .expand-doubleright').removeClass('is-active');
@@ -103,7 +103,28 @@ $(document).ready(function () {
       .addTo(controller);
 
     sceneResetFlg = true;
+
+    /** section06 **/
+    scene06 = new ScrollMagic.Scene({
+        triggerElement: "#js-section06",
+        triggerHook: 'onCenter',
+        duration: (winH / 2)
+      })
+      //.setClassToggle($pageList.eq(2), "current")
+      .offset(winH / 3)
+      .on('enter', function (e) {
+        $('#js-section06 .expand-left,#js-section06 .expand-right').addClass('is-active');
+
+      })
+      .on('leave', function (e) {
+        $('#js-section06 .expand-left,#js-section06 .expand-right').removeClass('is-active');
+      })
+      //.addIndicators({name:'section06'}) // add indicators (requires plugin)
+      .addTo(controller);
+
+    sceneResetFlg = true;
   }
+
 });
 
 

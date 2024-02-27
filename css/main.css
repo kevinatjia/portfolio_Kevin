@@ -715,8 +715,8 @@ button:focus {
 
 .image-top {
     position: relative;
-    top: 0;
-    left: 0;
+    left: 50%;
+    transform: translateX(-50%);
     z-index: 3;
 }
 
@@ -736,6 +736,110 @@ button:focus {
 .image-back {
     z-index: 1;
     transition: ease 1s;
+}
+
+
+/* Work 6 */
+
+.section06 {
+    position: relative;
+    height: auto;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    overflow: hidden;
+}
+
+.section.section06 .expand-images {
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+.section.section06 .image-mid.expand-left.is-active {
+    transform: translate(calc(-50% - 25vw), -50%);
+    transition: ease .5s;
+}
+
+.section.section06 .image-mid.expand-right.is-active {
+    transform: translate(calc(-50% + 25vw), -50%);
+    transition: ease .5s;
+}
+
+#contents h2 {
+    color: var(--secondary-color);
+    line-height: 3;
+}
+
+#contents #test-sheet {
+    width: 100%;
+    height: 200px; /* Adjust the initial height as needed */
+    border: 0; /* Remove iframe border */
+}
+
+@media screen and (max-width: 576px) {
+    #contents #test-sheet {
+        height: 600px;
+    }
+}
+
+#contents .flex-container {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  
+    display: -webkit-box;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+  
+    -webkit-flex-flow: row wrap;
+    justify-content: end;
+    align-items: stretch;
+}
+
+#contents .flex-item {
+    width: 150px;
+    padding: 6px;
+    position: relative; /* Required for absolute positioning within the cell */
+    display: flex; /* Added to make children flex items */
+    flex-direction: column; /* Stack children vertically */
+    align-items: stretch; /* Make children (col-label) same height */
+}
+
+#contents .col-label {
+    border-bottom: 1px solid var(--tertiary-color);
+    padding-bottom: 6px;
+    font-weight: 400;
+    margin-top: auto;
+    margin-bottom: 6px;
+}
+
+#contents .sticky-col {
+    width: 20px !important;
+    text-align: right;
+}
+
+#contents .fraction-container {
+    position: relative;
+    height: 20px;
+}
+
+#contents .fraction-bar {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    height: 16px;
+    background-color: green;
+    z-index: 1;
+}
+
+#contents .sketch {
+    -webkit-filter: grayscale(100%); /* Safari 6.0 - 9.0 */
+    filter: grayscale(100%);
 }
 
 /* Side frame */
