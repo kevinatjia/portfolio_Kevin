@@ -436,6 +436,10 @@ body {
 }
 
 @media screen and (max-width: 576px) {
+    #catalogue .overlay {
+        opacity: 1;
+    }
+
     #catalogue .caption {
         writing-mode: horizontal-tb;
     }

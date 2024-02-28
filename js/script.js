@@ -199,7 +199,7 @@ $(document).ready(function () {
 
 
 
-// hover effect
+// catalogue hover effect
 $(document).ready(function hover_opacity() {
 
   var $catalogue = $('#catalogue .work-container');
